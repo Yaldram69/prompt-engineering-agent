@@ -1,0 +1,19 @@
+{
+  "id": "crispe",
+  "name": "CRISPE",
+  "full_name": "Capacity-Role-Insight-Statement-Personality-Experiment",
+  "description": "Framework for detailed planning and strategic analysis.",
+  "complexity": "advanced",
+  "best_for": ["writing", "analysis", "coding"],
+  "template": "Capacity: {{capacity}}\nRole: {{role}}\nInsight: {{insight}}\nStatement: {{statement}}\nPersonality: {{personality}}\nExperiment: {{experiment}}",
+  "variables": [
+    {"name": "capacity", "description": "The capacity or constraint", "required": true},
+    {"name": "role", "description": "The role to assume", "required": true},
+    {"name": "insight", "description": "The key insight", "required": true},
+    {"name": "statement", "description": "The main statement or answer", "required": true},
+    {"name": "personality", "description": "The tone or persona", "required": true},
+    {"name": "experiment", "description": "A suggested experiment or next step", "required": true}
+  ],
+  "example": "Capacity: The team has limited resources.\nRole: Strategy advisor.\nInsight: Speed matters more than perfection.\nStatement: Prioritize the highest-impact steps.\nPersonality: Clear and confident.\nExperiment: Test a small pilot first.",
+  "when_to_use": "Use for rich planning and analytical prompts."
+}

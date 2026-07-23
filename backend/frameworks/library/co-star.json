@@ -1,0 +1,19 @@
+{
+  "id": "co-star",
+  "name": "CO-STAR",
+  "full_name": "Context-Objective-Style-Tone-Audience-Response",
+  "description": "Framework for content and marketing tasks.",
+  "complexity": "advanced",
+  "best_for": ["marketing", "content-creation"],
+  "template": "Context: {{context}}\nObjective: {{objective}}\nStyle: {{style}}\nTone: {{tone}}\nAudience: {{audience}}\nResponse: {{response}}",
+  "variables": [
+    {"name": "context", "description": "The situation or background", "required": true},
+    {"name": "objective", "description": "The intended outcome", "required": true},
+    {"name": "style", "description": "The writing style", "required": true},
+    {"name": "tone", "description": "The tone of the response", "required": true},
+    {"name": "audience", "description": "The target audience", "required": true},
+    {"name": "response", "description": "The expected response structure", "required": true}
+  ],
+  "example": "Context: Launching a new product.\nObjective: Increase awareness.\nStyle: Persuasive.\nTone: Confident.\nAudience: Young professionals.\nResponse: Use a short campaign outline.",
+  "when_to_use": "Use for audience-focused content and marketing prompts."
+}

@@ -1,0 +1,18 @@
+{
+  "id": "coast",
+  "name": "COAST",
+  "full_name": "Context-Objective-Actions-Signals-Tone",
+  "description": "Useful for planning and content creation tasks.",
+  "complexity": "moderate",
+  "best_for": ["planning", "strategy", "content creation"],
+  "template": "Context: {{context}}\nObjective: {{objective}}\nActions: {{actions}}\nSignals: {{signals}}\nTone: {{tone}}",
+  "variables": [
+    {"name": "context", "description": "The current situation", "required": true},
+    {"name": "objective", "description": "The desired outcome", "required": true},
+    {"name": "actions", "description": "The key actions", "required": true},
+    {"name": "signals", "description": "The relevant signals or cues", "required": true},
+    {"name": "tone", "description": "The desired tone", "required": true}
+  ],
+  "example": "Context: A new campaign.\nObjective: Increase awareness.\nActions: Build a teaser and launch sequence.\nSignals: Customer feedback and reach.\nTone: Confident and energetic.",
+  "when_to_use": "Use for strategy and content-planning prompts."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "aida",
+  "name": "AIDA",
+  "full_name": "Attention-Interest-Desire-Action",
+  "description": "Framework for persuasive messaging and sales content.",
+  "complexity": "moderate",
+  "best_for": ["copywriting", "marketing", "sales"],
+  "template": "Attention: {{attention}}\nInterest: {{interest}}\nDesire: {{desire}}\nAction: {{action}}",
+  "variables": [
+    {"name": "attention", "description": "How to capture attention", "required": true},
+    {"name": "interest", "description": "How to build interest", "required": true},
+    {"name": "desire", "description": "How to create desire", "required": true},
+    {"name": "action", "description": "The requested call to action", "required": true}
+  ],
+  "example": "Attention: Highlight a pain point.\nInterest: Explain the value.\nDesire: Show the outcome.\nAction: Invite the reader to learn more.",
+  "when_to_use": "Use for persuasive and conversion-oriented prompts."
+}

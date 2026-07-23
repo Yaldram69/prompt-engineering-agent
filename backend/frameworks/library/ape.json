@@ -1,0 +1,16 @@
+{
+  "id": "ape",
+  "name": "APE",
+  "full_name": "Action-Purpose-Expectation",
+  "description": "Compact framework for clear action-oriented prompts.",
+  "complexity": "simple",
+  "best_for": ["writing", "analysis", "planning"],
+  "template": "Action: {{action}}\nPurpose: {{purpose}}\nExpectation: {{expectation}}",
+  "variables": [
+    {"name": "action", "description": "The action to take", "required": true},
+    {"name": "purpose", "description": "The purpose of the action", "required": true},
+    {"name": "expectation", "description": "The expected output", "required": true}
+  ],
+  "example": "Action: Draft a proposal.\nPurpose: Win stakeholder support.\nExpectation: Provide a concise and persuasive summary.",
+  "when_to_use": "Use for action-oriented and planning prompts."
+}

@@ -1,0 +1,19 @@
+{
+  "id": "create",
+  "name": "CREATE",
+  "full_name": "Characters-Relationship-Environment-Aim-Tone-Extras",
+  "description": "Framework for storytelling and creative writing.",
+  "complexity": "advanced",
+  "best_for": ["storytelling", "creative writing"],
+  "template": "Characters: {{characters}}\nRelationship: {{relationship}}\nEnvironment: {{environment}}\nAim: {{aim}}\nTone: {{tone}}\nExtras: {{extras}}",
+  "variables": [
+    {"name": "characters", "description": "The primary characters", "required": true},
+    {"name": "relationship", "description": "The relationship between them", "required": true},
+    {"name": "environment", "description": "The setting", "required": true},
+    {"name": "aim", "description": "The purpose of the scene", "required": true},
+    {"name": "tone", "description": "The desired tone", "required": true},
+    {"name": "extras", "description": "Any additional details", "required": true}
+  ],
+  "example": "Characters: A young founder and a skeptical investor.\nRelationship: They need to build trust.\nEnvironment: A startup pitch.\nAim: Create tension and momentum.\nTone: Dramatic and energetic.\nExtras: Add vivid detail and strong dialogue.",
+  "when_to_use": "Use for creative storytelling prompts."
+}

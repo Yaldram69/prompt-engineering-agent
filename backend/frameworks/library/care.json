@@ -1,0 +1,17 @@
+{
+  "id": "care",
+  "name": "CARE",
+  "full_name": "Context-Action-Result-Example",
+  "description": "Useful for practical guidance and examples.",
+  "complexity": "moderate",
+  "best_for": ["writing", "coding", "content creation"],
+  "template": "Context: {{context}}\nAction: {{action}}\nResult: {{result}}\nExample: {{example}}",
+  "variables": [
+    {"name": "context", "description": "The situation", "required": true},
+    {"name": "action", "description": "The action to take", "required": true},
+    {"name": "result", "description": "The intended result", "required": true},
+    {"name": "example", "description": "An example or model", "required": true}
+  ],
+  "example": "Context: A new product launch.\nAction: Write a launch message.\nResult: Generate excitement.\nExample: Provide a short example draft.",
+  "when_to_use": "Use when practical guidance and examples matter."
+}

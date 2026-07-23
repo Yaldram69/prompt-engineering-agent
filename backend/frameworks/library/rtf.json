@@ -1,0 +1,16 @@
+{
+  "id": "rtf",
+  "name": "RTF",
+  "full_name": "Role-Task-Format",
+  "description": "Simple framework for direct writing tasks.",
+  "complexity": "simple",
+  "best_for": ["writing", "analysis"],
+  "template": "Role: {{role}}\nTask: {{task}}\nFormat: {{format}}",
+  "variables": [
+    {"name": "role", "description": "The role the assistant should adopt", "required": true},
+    {"name": "task", "description": "The core task", "required": true},
+    {"name": "format", "description": "The desired output structure", "required": true}
+  ],
+  "example": "Role: You are a professional assistant.\nTask: Draft a concise email.\nFormat: Use a subject line and a clear body.",
+  "when_to_use": "Use for direct, concise tasks."
+}

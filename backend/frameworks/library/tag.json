@@ -1,0 +1,16 @@
+{
+  "id": "tag",
+  "name": "TAG",
+  "full_name": "Task-Action-Goal",
+  "description": "Compact framework for concise prompts.",
+  "complexity": "simple",
+  "best_for": ["writing", "planning", "productivity"],
+  "template": "Task: {{task}}\nAction: {{action}}\nGoal: {{goal}}",
+  "variables": [
+    {"name": "task", "description": "The task to complete", "required": true},
+    {"name": "action", "description": "The required action", "required": true},
+    {"name": "goal", "description": "The target outcome", "required": true}
+  ],
+  "example": "Task: Draft a short update.\nAction: Write a concise monthly summary.\nGoal: Keep stakeholders informed.",
+  "when_to_use": "Use for simple task-oriented prompts."
+}

@@ -1,0 +1,14 @@
+{
+  "id": "no-framework",
+  "name": "No Framework Required",
+  "full_name": "Direct Instruction",
+  "description": "Minimal structure for simple requests.",
+  "complexity": "none",
+  "best_for": ["translation", "q-and-a", "definitions"],
+  "template": "Instruction: {{instruction}}",
+  "variables": [
+    {"name": "instruction", "description": "The user request", "required": true}
+  ],
+  "example": "Instruction: Translate this sentence into Spanish.",
+  "when_to_use": "Use for simple tasks that do not need a formal structure."
+}

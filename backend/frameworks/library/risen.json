@@ -1,0 +1,18 @@
+{
+  "id": "risen",
+  "name": "RISEN",
+  "full_name": "Role-Instructions-Steps-End Goal-Narrowing",
+  "description": "Framework for reasoning-heavy and comparative tasks.",
+  "complexity": "advanced",
+  "best_for": ["comparison", "analysis", "planning"],
+  "template": "Role: {{role}}\nInstructions: {{instructions}}\nSteps: {{steps}}\nEnd Goal: {{end_goal}}\nNarrowing: {{narrowing}}",
+  "variables": [
+    {"name": "role", "description": "The role to adopt", "required": true},
+    {"name": "instructions", "description": "The task instructions", "required": true},
+    {"name": "steps", "description": "The reasoning steps", "required": true},
+    {"name": "end_goal", "description": "The desired outcome", "required": true},
+    {"name": "narrowing", "description": "The scope limit", "required": true}
+  ],
+  "example": "Role: Business analyst.\nInstructions: Compare two vendors.\nSteps: Evaluate cost, scalability, and support.\nEnd Goal: Recommend a best fit.\nNarrowing: Focus on enterprise needs.",
+  "when_to_use": "Use for analytical and decision-support prompts."
+}

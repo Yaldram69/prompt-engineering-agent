@@ -1,0 +1,17 @@
+{
+  "id": "stoke",
+  "name": "STOKE",
+  "full_name": "Subject-Task-Output-Key expectations",
+  "description": "A simple structure for summarization and coding tasks.",
+  "complexity": "simple",
+  "best_for": ["writing", "summarization", "coding"],
+  "template": "Subject: {{subject}}\nTask: {{task}}\nOutput: {{output}}\nKey expectations: {{key_expectations}}",
+  "variables": [
+    {"name": "subject", "description": "The subject of the task", "required": true},
+    {"name": "task", "description": "The required action", "required": true},
+    {"name": "output", "description": "The requested output", "required": true},
+    {"name": "key_expectations", "description": "Any key constraints", "required": true}
+  ],
+  "example": "Subject: A technical overview.\nTask: Summarize the key points.\nOutput: A concise bullet list.\nKey expectations: Keep it approachable.",
+  "when_to_use": "Use for summarization and straightforward coding prompts."
+}

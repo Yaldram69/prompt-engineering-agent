@@ -1,0 +1,18 @@
+{
+  "id": "scope",
+  "name": "SCOPE",
+  "full_name": "Situation-Constraints-Objective-Plan-Execute",
+  "description": "Framework for planning and execution tasks.",
+  "complexity": "advanced",
+  "best_for": ["planning", "strategy", "project management"],
+  "template": "Situation: {{situation}}\nConstraints: {{constraints}}\nObjective: {{objective}}\nPlan: {{plan}}\nExecute: {{execute}}",
+  "variables": [
+    {"name": "situation", "description": "The current situation", "required": true},
+    {"name": "constraints", "description": "Any limitations", "required": true},
+    {"name": "objective", "description": "The target outcome", "required": true},
+    {"name": "plan", "description": "The plan to pursue", "required": true},
+    {"name": "execute", "description": "The execution steps", "required": true}
+  ],
+  "example": "Situation: A team needs a launch plan.\nConstraints: Limited time and budget.\nObjective: Deliver a successful launch.\nPlan: Outline the milestones.\nExecute: Provide a step-by-step checklist.",
+  "when_to_use": "Use for structured planning and project execution prompts."
+}

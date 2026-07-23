@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Prompt Engineering Agent</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="background-glow"></div>
+    <main class="app-shell">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">Prompt Engineering Agent</p>
+          <h1>Turn everyday requests into optimized prompts.</h1>
+        </div>
+        <div class="pill-row">
+          <span class="pill">Automatic Framework Selection</span>
+          <span class="pill">Manual Mode</span>
+          <span class="pill">No-Framework Detection</span>
+        </div>
+      </header>
+
+      <section class="hero-grid">
+        <div class="hero-card">
+          <p class="hero-copy">
+            Describe what you want in simple English and the agent will analyze the task, choose the most suitable prompt engineering framework,
+            and generate a professionally structured prompt you can use immediately.
+          </p>
+
+          <div class="step-grid">
+            <article class="step-card">
+              <h3>1. Intent Analysis</h3>
+              <p>Classifies the task type, complexity, and whether a framework is even needed.</p>
+            </article>
+            <article class="step-card">
+              <h3>2. Framework Selection</h3>
+              <p>Chooses the lightest effective framework for the request.</p>
+            </article>
+            <article class="step-card">
+              <h3>3. Prompt Generation</h3>
+              <p>Creates a clear, structured, and token-efficient prompt ready for any LLM.</p>
+            </article>
+          </div>
+        </div>
+
+        <section class="panel">
+          <form id="prompt-form">
+            <label for="user-request">What do you want AI to do?</label>
+            <textarea id="user-request" rows="6" placeholder="Example: Create a LinkedIn campaign to promote my Data & AI training."></textarea>
+
+            <div class="controls">
+              <div>
+                <label for="mode">Mode</label>
+                <select id="mode">
+                  <option value="automatic">Automatic</option>
+                  <option value="manual">Manual</option>
+                </select>
+              </div>
+
+              <div>
+                <label for="framework">Framework</label>
+                <select id="framework" disabled>
+                  <option value="">Select a framework</option>
+                </select>
+              </div>
+            </div>
+
+            <button type="submit">Generate Optimized Prompt</button>
+          </form>
+        </section>
+      </section>
+
+      <section class="info-strip">
+        <div class="info-card">
+          <h2>Frameworks</h2>
+          <div id="framework-list" class="chip-row"></div>
+        </div>
+        <div class="info-card">
+          <h2>Why it works</h2>
+          <p>It preserves your original intent while adding structure only where it improves clarity, accuracy, and output quality.</p>
+        </div>
+      </section>
+
+      <section class="results" id="results" aria-live="polite">
+        <div class="result-card">
+          <h2>Selected Framework</h2>
+          <p id="selected-framework">Waiting for your request…</p>
+        </div>
+        <div class="result-card">
+          <h2>Why This Framework</h2>
+          <p id="selection-reason">The agent will explain why the chosen framework fits your request.</p>
+        </div>
+        <div class="result-card result-card-wide">
+          <div class="result-header">
+            <h2>Optimized Prompt</h2>
+            <button id="copy-button" type="button">Copy</button>
+          </div>
+          <pre id="optimized-prompt">Your optimized prompt will appear here.</pre>
+        </div>
+      </section>
+    </main>
+
+    <script src="/script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,16 @@
+{
+  "id": "bab",
+  "name": "BAB",
+  "full_name": "Before-After-Bridge",
+  "description": "Useful for copywriting and storytelling tasks.",
+  "complexity": "simple",
+  "best_for": ["copywriting", "marketing", "storytelling"],
+  "template": "Before: {{before}}\nAfter: {{after}}\nBridge: {{bridge}}",
+  "variables": [
+    {"name": "before", "description": "The current situation", "required": true},
+    {"name": "after", "description": "The target future state", "required": true},
+    {"name": "bridge", "description": "The change mechanism", "required": true}
+  ],
+  "example": "Before: Customers are unaware.\nAfter: Customers are engaged.\nBridge: Use a clear value proposition.",
+  "when_to_use": "Use for persuasive messaging and storytelling prompts."
+}

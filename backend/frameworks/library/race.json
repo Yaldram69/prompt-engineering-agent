@@ -1,0 +1,17 @@
+{
+  "id": "race",
+  "name": "RACE",
+  "full_name": "Role-Action-Context-Expectation",
+  "description": "Used for role-based writing and analytical tasks.",
+  "complexity": "moderate",
+  "best_for": ["writing", "analysis", "problem-solving"],
+  "template": "Role: {{role}}\nAction: {{action}}\nContext: {{context}}\nExpectation: {{expectation}}",
+  "variables": [
+    {"name": "role", "description": "The role to adopt", "required": true},
+    {"name": "action", "description": "The action to take", "required": true},
+    {"name": "context", "description": "The context of the task", "required": true},
+    {"name": "expectation", "description": "The desired output", "required": true}
+  ],
+  "example": "Role: Senior advisor.\nAction: Prepare a recommendation.\nContext: A growing business challenge.\nExpectation: Provide a concise evaluation.",
+  "when_to_use": "Use for analytical or role-based prompts."
+}
